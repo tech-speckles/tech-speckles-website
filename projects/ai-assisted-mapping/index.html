@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI-assisted Map Creation &amp; Editing — Tech Speckles</title>
+  <meta name="description" content="Development of an AI-assisted mapping system that creates and edits maps through natural language, combining geographic data, location resolution and map visualization.">
+  <link rel="canonical" href="https://techspeckles.com/projects/ai-assisted-mapping/">
+  <meta name="theme-color" content="#08796e">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AI-assisted Map Creation &amp; Editing — Tech Speckles">
+  <meta property="og:description" content="Development of an AI-assisted mapping system that creates and edits maps through natural language, combining geographic data, location resolution and map visualization.">
+  <meta property="og:url" content="https://techspeckles.com/projects/ai-assisted-mapping/">
+  <link rel="stylesheet" href="/assets/company.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="container header-inner">
+    <a class="wordmark" href="/">Tech Speckles</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="/services/">Geospatial Services</a>
+      <a href="/projects/" aria-current="location">Projects</a>
+      <a href="/products/">Products</a>
+      <a href="/our-creations/">Our Creations</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+  </div></header>
+  <main id="main" class="editorial container">
+    <article class="editorial-content editorial-detail">
+      <header class="editorial-header">
+        <p class="editorial-back"><a href="/projects/">&larr; Projects</a></p>
+        <h1>AI-assisted Map Creation &amp; Editing</h1>
+        <div class="evidence-meta case-meta"><span>Professional work</span><span class="evidence-status">Ongoing client project</span></div>
+        <p class="editorial-intro">Development of a conversational mapping service that turns natural-language requests into geographic features and map edits. The work connects AI, geographic data services and an existing professional mapping platform.</p>
+      </header>
+
+      <div class="editorial-body">
+        <nav class="editorial-jump editorial-rail" aria-label="On this page">
+          <span class="rail-label">On this page</span>
+          <a href="#problem">The problem</a>
+          <a href="#workflow">How it works</a>
+          <a href="#engineering">Engineering considerations</a>
+          <a href="#outputs">Outputs and status</a>
+        </nav>
+        <div class="editorial-sections">
+      <section id="problem">
+        <h2>The problem</h2>
+        <p>Creating a map from a written description involves more than placing markers. An editor may need to find locations, distinguish places with similar names, choose relevant geographic features, add routes and decide how the information should be presented.</p>
+        <p>The objective is to let users describe the map they need, then refine it through follow-up instructions without having to rebuild the map for each request.</p>
+      </section>
+
+      <section id="workflow">
+        <h2>How the system works</h2>
+        <p>The work combines natural-language interpretation with geographic data retrieval, map editing and mapping platform integration.</p>
+        <ol class="editorial-steps workflow-steps">
+          <li><strong>Interpret the request.</strong> Identify the locations, map features and changes implied by the user's description.</li>
+          <li><strong>Resolve geographic information.</strong> Use geographic services to find coordinates, administrative areas or route geometries rather than relying on coordinates supplied by a language model.</li>
+          <li><strong>Create or update the map.</strong> Apply the requested changes to the current map, retaining the relevant existing features and conversation context.</li>
+          <li><strong>Deliver the result.</strong> Pass the updated map to the mapping platform for interactive viewing or rendering in supported formats.</li>
+        </ol>
+        
+        <div class="editorial-conversation">
+          <h3>Example conversation</h3>
+          <blockquote>
+            <p>“Create a map showing London and Manchester.”</p>
+            <p>“Add a route between the two cities.”</p>
+            <p>“Make the route more prominent and label both cities.”</p>
+          </blockquote>
+          <p class="editorial-note">Each instruction builds on the previous map. This is an illustrative conversation rather than an actual client result.</p>
+        </div>
+      </section>
+
+      <section id="engineering">
+        <h2>Engineering considerations</h2><div class="data-service-list"><div class="data-service-row"><h3>Geographic accuracy and ambiguity</h3><div><p>Place names can refer to multiple geographic locations, and a route or area must be represented by usable geometry. The integration separates language interpretation from location lookup so that the map is based on geographic service results. Where a request is ambiguous, the conversation can ask for clarification.</p></div></div><div class="data-service-row"><h3>Maintaining map context</h3><div><p>Follow-up instructions need to refer to features that already exist on the map. Preserving the map state and its revisions allows the system to distinguish a new map request from a modification to an existing map.</p></div></div><div class="data-service-row"><h3>Connecting AI with mapping applications</h3><div><p>The backend is integrated with the existing mapping platform through APIs. It also exposes map creation and editing through the Model Context Protocol (MCP), enabling compatible AI applications to interact with the mapping service.</p></div></div></div></section>
+
+      <section id="outputs">
+        <h2>Map outputs and current status</h2>
+        <p>The integration supports interactive map outputs as well as rendered maps and animations where supported by the mapping platform. This is ongoing client work, covering the development of the conversational service and its integration with existing geographic and mapping services.</p>
+        <p class="editorial-note">Client identity, proprietary data and implementation details are not disclosed.</p>
+        <p><a href="/services/#geoai">Explore geospatial AI services</a> &middot; <a href="/contact/">Discuss a related project</a></p>
+      </section>
+        </div>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner">
+    <span>&copy; <span id="year">2026</span> Tech Speckles</span>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="/services/">Geospatial Services</a>
+      <a href="/projects/">Projects</a>
+      <a href="/products/">Products</a>
+      <a href="/our-creations/">Our Creations</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+  </div></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="/assets/editorial-nav.js" defer></script>
+</body>
+</html>
