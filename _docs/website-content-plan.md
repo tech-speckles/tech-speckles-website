@@ -13,6 +13,10 @@ Three distinct activities:
 
 Do not advertise general web development, backend development, chatbot development or non-geospatial automation as client services. Do not imply a large team, certifications, client outcomes or experience that cannot be substantiated. Use specific language and describe deliverables rather than generic promises.
 
+## Editorial voice
+
+Use neutral, specific company language throughout. Use first person singular only for a clearly identified founder speaking about personal experience or motivation. Retain established section labels such as Our Creations; do not use collective pronouns in body copy merely to sound warmer. Avoid implying a team.
+
 ## Information architecture
 
 | Route | Navigation label | Purpose |
@@ -34,16 +38,16 @@ Logo links home. Footer repeats key navigation and provides product support link
 
 ### Hero
 
-**Geospatial engineering and software development**
+**Geospatial engineering and independent software products**
 
-Tech Speckles is an independent software business specializing in geospatial data processing, GIS automation and AI integration. We also develop our own applications and software tools.
+Tech Speckles is an independent software business specializing in geospatial data processing, GIS automation and AI integration. It also develops independent applications and software tools.
 
 Primary action: Explore geospatial services → /services/
 Secondary action: Discuss a GIS project → /contact/
 
 ### Geospatial Services
 
-We work with geographic datasets, spatial databases and processing workflows, from cleaning raw data to integrating it into applications.
+Services cover geographic datasets, spatial databases and processing workflows, from cleaning raw data to integrating it into applications.
 
 - **GIS data cleaning and validation:** Identify invalid geometries, duplicate features, inconsistent attributes and coordinate reference system issues. Deliver cleaned data and documented quality checks.
 - **Spatial data integration:** Combine geographic datasets from different sources, including OpenStreetMap, government open data and customer-provided records.
@@ -59,7 +63,7 @@ Action: View geospatial services → /services/
 
 Editorial note: Do not publish the second card as written if it remains too vague; omit until approved details are available. Do not reveal client names, locations that identify clients, proprietary data, internal URLs, screenshots or confidential implementation details. The first card must not imply completed outcomes. Use anonymous descriptions only.
 
-Action: Explore our work → /projects/
+Action: Explore projects → /projects/
 
 ### Technical Demonstrations
 
@@ -71,7 +75,7 @@ Action: View technical demonstrations → /projects/#demonstrations (only when s
 
 ### Software Products
 
-We build and maintain software tools for everyday work and business workflows.
+Software tools for everyday work and business workflows.
 
 **Google Workspace Add-ons**
 Tools that work within Google Workspace, including Smart Column Cleaner for cleaning and deduplicating spreadsheet data.
@@ -82,7 +86,7 @@ Do not feature QR or chatbot products until they have a defined public offering.
 
 ### Our Creations
 
-We explore ideas inspired by everyday life and build applications around them.
+Some ideas begin with curiosity about everyday life. Fork n Bake is one such initiative.
 
 **Fork n Bake**
 A recipe journaling application for people who develop and improve their recipes over time. Keep recipe versions, record cooking and baking attempts, add observations and mark the best version so far.
@@ -93,7 +97,7 @@ Do not call these hobby projects, personal projects or experiments. Do not imply
 
 ### About Tech Speckles
 
-Tech Speckles brings software engineering experience to geospatial data and mapping projects. Our approach is to understand the data, build a reproducible workflow and make the results easy to inspect and use.
+Tech Speckles brings software engineering experience to geospatial data and mapping projects. The approach is to understand the data, build a reproducible workflow and make the results easy to inspect and use.
 
 Action: About Tech Speckles → /about/
 
@@ -101,7 +105,7 @@ Action: About Tech Speckles → /about/
 
 **Working with geographic data?**
 
-Tell us about your dataset, the problem you are trying to solve and the output you need.
+Describe your dataset, the problem you are trying to solve and the output you need.
 
 Action: Discuss a project → /contact/
 Email: hello@techspeckles.com
@@ -112,7 +116,7 @@ Email: hello@techspeckles.com
 
 Title: GIS Data Processing, Automation & GeoAI Integration
 
-Intro: We help businesses prepare, integrate and process geographic information. Our focus is on reliable data, reproducible workflows and outputs that can be used in spatial databases, GIS tools or mapping applications.
+Intro: Geographic data preparation, integration and processing for businesses, with a focus on reliable data, reproducible workflows and outputs suitable for spatial databases, GIS tools or mapping applications.
 
 | Service | Typical work | Example deliverables |
 | --- | --- | --- |
@@ -159,7 +163,7 @@ GeoAI demonstration concept: extract geographic features, validate, report issue
 
 ### /products/ — Software Products
 
-Intro: We develop software tools designed to make everyday work and business workflows easier.
+Intro: Software tools designed to make everyday work and business workflows easier.
 
 Google Workspace Add-ons — Smart Column Cleaner helps users clean and organize spreadsheet data without leaving Google Sheets.
 Link: /google-addons/
@@ -175,7 +179,7 @@ Do not duplicate pricing or privacy claims here; the existing product pages are 
 
 ### /our-creations/ — Our Creations
 
-Intro: Some ideas begin with a question about everyday life. We develop applications that give those ideas a useful form.
+Intro: Some ideas begin with a question about everyday life. These applications give those ideas a useful form.
 
 Fork n Bake — Recipes evolve with every attempt. Fork n Bake helps people keep track of that evolution: recipe versions, cooking and baking results, observations and the best version so far. It is designed for people who want to learn from their own cooking rather than simply save recipes.
 Link: https://forknbake.com/
@@ -184,13 +188,13 @@ Leave future nature-related initiatives unlisted until they exist.
 
 ### /about/ — About Tech Speckles
 
-Tech Speckles is an independent software development business based in India. Our professional work focuses on geospatial engineering, including spatial data processing, mapping and AI integration.
+Tech Speckles is an independent software development business based in India. Its professional work focuses on geospatial engineering, including spatial data processing, mapping and AI integration.
 
-We approach geospatial projects as engineering problems: understand the source data, define the required output, build repeatable processing steps and document how the results were produced.
+The approach to geospatial projects is straightforward: understand the source data, define the required output, build repeatable processing steps and document how the results were produced.
 
-Alongside client work, we develop our own software products and applications in areas that interest us.
+Alongside client work, Tech Speckles develops independent software products and applications.
 
-We are a founder-led business. Clients communicate directly with the engineer working on their project.
+Tech Speckles is a founder-led business. Clients communicate directly with the engineer working on their project.
 
 Editorial note: Add a founder bio, open-source links and professional experience details only after verifying accuracy and public disclosure permission. Do not publish client names. Do not invent years of experience, team size or testimonials.
 
