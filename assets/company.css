@@ -1,0 +1,66 @@
+/* Tech Speckles company pages only. Legacy product pages use site.css. */
+:root {
+  color-scheme: light;
+  --ink: #17282c;
+  --muted: #53666b;
+  --accent: #08796e;
+  --accent-hover: #055b53;
+  --line: #dce5e3;
+  --surface: #f3f8f7;
+  --white: #fff;
+  --measure: 72ch;
+  --width: 1160px;
+  --gutter: clamp(1rem, 4vw, 2.5rem);
+  --radius: 8px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--white); color: var(--ink); font: 1rem/1.65 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+img, svg { max-width: 100%; }
+img { height: auto; }
+a { color: var(--accent); text-underline-offset: .2em; }
+a:hover { color: var(--accent-hover); }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+.skip-link { position: absolute; top: .5rem; left: .5rem; padding: .6rem 1rem; background: var(--white); transform: translateY(-180%); z-index: 10; }
+.skip-link:focus { transform: translateY(0); }
+.container { width: min(100%, var(--width)); margin-inline: auto; padding-inline: var(--gutter); }
+.site-header { border-bottom: 1px solid var(--line); }
+.header-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem 2rem; padding-block: 1.15rem; }
+.wordmark { font-size: 1.3rem; font-weight: 700; letter-spacing: -.035em; color: var(--ink); text-decoration: none; white-space: nowrap; }
+.site-nav { display: flex; flex-wrap: wrap; gap: .5rem 1.35rem; align-items: center; }
+.site-nav a { font-size: .925rem; color: var(--muted); text-decoration: none; }
+.site-nav a:hover, .site-nav a[aria-current="page"] { color: var(--accent); text-decoration: underline; }
+.hero { padding-block: clamp(3rem, 8vw, 6rem); }
+.eyebrow { margin: 0 0 .85rem; color: var(--accent); font-size: .82rem; font-weight: 700; letter-spacing: .075em; text-transform: uppercase; }
+h1, h2, h3 { line-height: 1.2; letter-spacing: -.025em; margin: 0 0 .8rem; }
+h1 { font-size: clamp(2.25rem, 5vw, 3.65rem); max-width: 22ch; }
+h2 { font-size: clamp(1.6rem, 3vw, 2.25rem); }
+h3 { font-size: 1.2rem; }
+p { margin: 0 0 1rem; }
+.lead { font-size: clamp(1.1rem, 2vw, 1.3rem); color: var(--muted); max-width: var(--measure); }
+.muted { color: var(--muted); }
+.prose { max-width: var(--measure); }
+.actions { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem 1rem; margin-top: 1.5rem; }
+.button { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: .6rem 1.1rem; border: 1px solid var(--accent); border-radius: var(--radius); background: var(--accent); color: var(--white); text-decoration: none; font-weight: 600; }
+.button:hover { background: var(--accent-hover); color: var(--white); }
+.button.secondary { background: transparent; color: var(--accent); }
+.button.secondary:hover { background: var(--surface); }
+.section { padding-block: clamp(2.5rem, 6vw, 4.5rem); border-top: 1px solid var(--line); }
+.section.tint { background: var(--surface); }
+.section-intro { max-width: var(--measure); color: var(--muted); margin-bottom: 1.6rem; }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.card { padding: clamp(1.1rem, 3vw, 1.65rem); border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); }
+.card p:last-child { margin-bottom: 0; }
+.card h3 a { color: var(--ink); }
+.text-link { font-weight: 600; }
+.status { display: inline-block; font-size: .82rem; color: var(--muted); border: 1px solid var(--line); padding: .15rem .55rem; border-radius: 4px; margin-bottom: .8rem; }
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.5rem, 5vw, 4rem); align-items: start; }
+.site-footer { border-top: 1px solid var(--line); padding-block: 2rem; color: var(--muted); font-size: .9rem; }
+.footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem 2rem; }
+.footer-links { display: flex; flex-wrap: wrap; gap: .5rem 1rem; }
+@media (max-width: 760px) {
+  .header-inner { align-items: flex-start; flex-direction: column; gap: .65rem; }
+  .site-nav { gap: .25rem 1rem; }
+  .site-nav a { padding-block: .4rem; }
+  .grid, .split { grid-template-columns: 1fr; }
+}
+@media print { .site-nav, .actions, .skip-link { display: none; } .section { break-inside: avoid; } }
