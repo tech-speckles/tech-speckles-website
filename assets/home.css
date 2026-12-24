@@ -1,0 +1,185 @@
+.company-overview .hero {
+  position: relative;
+  background: var(--surface);
+  overflow: hidden;
+  padding-block: clamp(4rem, 6vw, 6rem);
+}
+.hero-copy { position: relative; z-index: 1; width: 52%; }
+.company-overview .hero h1 {
+  font-size: clamp(3rem, 5.15vw, 4.55rem);
+  letter-spacing: -.061em;
+  line-height: 1.02;
+  margin-bottom: 1.55rem;
+}
+.hero h1 span { color: var(--accent); display: block; }
+.company-overview .hero .lead {
+  max-width: 49ch;
+  line-height: 1.6;
+  font-size: clamp(1.08rem, 1.42vw, 1.26rem);
+}
+.hero .actions { margin-top: 2rem; gap: .8rem; }
+.button { padding: .8rem 1.15rem; font-size: .96rem; }
+.button:not(.secondary)::after { content: "→"; font-size: 1.25rem; line-height: 1; margin-left: .75rem; }
+.button.secondary { color: var(--ink); border-color: #9fb6b1; }
+.button.secondary:hover { background: #e5f1eb; }
+
+.map {
+  position: absolute;
+  inset: 0 0 0 50%;
+  margin: 0;
+  --center: min(50%, 335px);
+}
+.terrain {
+  position: absolute;
+  height: 100%;
+  aspect-ratio: 3/2;
+  left: var(--center);
+  transform: translateX(-54%);
+  mask-image: linear-gradient(to right, transparent, black 34%, black 93%, transparent);
+}
+.map::after {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 -55%;
+  width: 75%;
+  background: linear-gradient(to right, var(--surface) 65%, transparent);
+  pointer-events: none;
+}
+[data-step="1"] .route, .map:not([data-step="3"]) .city b { display: none; }
+[data-step="2"] .route { opacity: .65; }
+.map figcaption {
+  position: absolute;
+  z-index: 1;
+  left: var(--center);
+  transform: translateX(-50%);
+  bottom: 5%;
+  width: min(95%, 28rem);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .8rem;
+  background: #fffffffa;
+  border: 1px solid #d4e1db;
+  border-radius: .9rem;
+  box-shadow: 0 7px 26px #123f3920;
+  padding: .9rem 1.15rem;
+}
+.map figcaption a {
+  font-size: .73rem;
+  text-transform: uppercase;
+  letter-spacing: .09em;
+  font-weight: bold;
+  text-decoration: none;
+}
+.map figcaption a::before { content: "✦"; margin-right: .5rem; font-size: 1rem; }
+.map figcaption p { text-wrap: balance; font-size: .95rem; line-height: 1.35; margin: .2rem 0 0; min-height: 2.7em; }
+.map small {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  font-size: .67rem;
+  background: #ffffffdb;
+  padding-inline: .45rem;
+}
+.map small a { color: var(--muted); }
+.steps:not([hidden]) { display: flex; gap: .4rem; }
+.steps button { border-radius: 50%; padding: 0; width: 38px; height: 38px; font-size: 1.2rem; }
+
+
+.company-overview .section { padding-block: clamp(3rem, 5vw, 4.8rem); color: var(--muted); }
+.company-overview .section h2 {
+  font-size: clamp(2rem, 3vw, 2.75rem);
+  letter-spacing: -.05em;
+  color: var(--ink);
+  margin-bottom: .7rem;
+}
+.section-intro { max-width: none; font-size: 1.1rem; }
+.section h3 { color: var(--ink); font-size: 1.35rem; letter-spacing: -.035em; }
+.text-link, .home-capabilities h3 a { text-decoration: none; }
+.text-link:hover, .home-capabilities h3 a:hover, .map figcaption a:hover { text-decoration: underline; }
+.home-capabilities { gap: 2rem; padding-top: 2rem; }
+.home-capabilities article + article { padding-left: 2rem; }
+.home-capabilities svg {
+  fill: none;
+  stroke: var(--accent);
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  stroke-width: 1.8;
+  margin-bottom: .65rem;
+}
+.home-capabilities h3 a { color: var(--ink); }
+.home-projects { margin-top: 2rem; gap: 2.5rem; }
+.home-projects article {
+  padding: 1.6rem 0 0;
+  border: 0;
+  border-top: 2px solid var(--accent);
+  display: flex;
+  flex-direction: column;
+}
+.home-projects .muted { color: var(--accent-hover); font-weight: bold; }
+.home-projects h3 { font-size: 1.75rem; max-width: 26ch; }
+.home-projects p:last-child { margin-top: auto; }
+#projects, .company-overview #about { background: var(--surface); }
+.split, #about .container { display: grid; grid-template-columns: 2fr 3fr; gap: 6%; }
+.home-reference { padding-left: 0; border: 0; }
+.home-reference p:has(.text-link) { margin-right: 1rem; display: inline-block; }
+.home-reference p:last-child { display: inline-block; }
+#contact { background: var(--ink); }
+#contact h2 { max-width: 25ch; color: white; }
+#contact .section-intro, #contact a { color: white; }
+#contact .button { background: #a0ead7; color: var(--ink); border-color: transparent; }
+#contact .button:hover { background: white; }
+
+@media (min-width: 961px) {
+  :is(#projects, #services) .container { position: relative; }
+  :is(#projects, #services) .actions {
+    position: absolute;
+    top: .7rem;
+    right: var(--gutter);
+    margin: 0;
+  }
+  :is(#projects, #services) h2 { margin-right: 16rem; }
+}
+@media (max-width: 1120px) {
+
+  .button { font-size: .89rem; padding-inline: .8rem; }
+  .home-capabilities { gap: 1rem; }
+  .home-capabilities article + article { padding-left: 1rem; }
+}
+@media (max-width: 960px) {
+  .company-overview .hero { padding: 3rem 0 0; }
+  .hero-copy { width: 100%; }
+  .company-overview .hero h1 { font-size: clamp(2rem, 9.9vw, 4rem); max-width: 17ch; }
+  .company-overview .hero .lead { max-width: 61ch; }
+  .map { position: relative; inset: auto; height: 520px; --center: 50%; }
+  .terrain {
+    top: -28px;
+    mask-image: linear-gradient(transparent 5%, black 17%, black 92%, transparent),
+                linear-gradient(to right, transparent, black 12%, black 88%, transparent);
+    mask-composite: intersect;
+  }
+  .map::after { display: none; }
+  .london b { left: auto; right: 2rem; }
+  .map figcaption { bottom: 1.6rem; }
+  .split, #about .container { grid-template-columns: 1fr; gap: .5rem; }
+}
+@media (max-width: 760px) {
+  .home-capabilities article + article { padding: 1.5rem 0 0; }
+  .home-capabilities { gap: 1.5rem; }
+  .home-projects { gap: 2rem; }
+  .hero .actions { margin-top: 1.3rem; }
+  .button { min-height: 48px; }
+  .map figcaption { padding: .65rem .8rem; gap: .4rem; }
+  .map figcaption p { font-size: .88rem; }
+  .map .city b { font-size: 1.1rem; }
+}
+@media (max-width: 530px) {
+  .hero .button { width: 100%; }
+  .map { margin-top: .8rem; }
+  .terrain { top: -40px; }
+  .map figcaption p { min-height: 4.05em; }
+}
+@media print {
+  .map, .menu-toggle { display: none; }
+  .hero-copy { width: auto; }
+}

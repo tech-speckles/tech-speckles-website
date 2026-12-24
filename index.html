@@ -12,13 +12,17 @@
   <meta property="og:description" content="GIS data processing, web mapping, geospatial data engineering, AI integration and software products.">
   <meta property="og:url" content="https://techspeckles.com/">
   <link rel="stylesheet" href="/assets/company.css">
+  <script src="/assets/menu.js" defer></script>
+  <link rel="stylesheet" href="/assets/home.css">
+  <script src="/assets/home.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container header-inner">
       <a class="wordmark" href="/" aria-current="page">Tech Speckles</a>
-      <nav class="site-nav" aria-label="Main navigation">
+      <button class="menu-toggle" aria-expanded="false" aria-controls="navigation" hidden>Menu</button>
+      <nav id="navigation" class="site-nav" aria-label="Main navigation">
         <a href="/services/">Geospatial Services</a>
         <a href="/projects/">Projects</a>
         <a href="/products/">Products</a>
@@ -30,13 +34,35 @@
   </header>
 
   <main id="main" class="company-overview">
-    <section class="hero container" aria-labelledby="hero-title">
-      <h1 id="hero-title">Geospatial engineering and software products</h1>
-      <p class="lead">Tech Speckles develops interactive web mapping and GIS applications, integrates AI into mapping workflows and provides geospatial data engineering services.</p>
-      <div class="actions">
-        <a class="button" href="/services/">Explore geospatial services</a>
-        <a class="button secondary" href="/contact/">Discuss a geospatial project</a>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-copy">
+          <h1 id="hero-title">Geospatial engineering and <span>software products</span></h1>
+          <p class="lead">Tech Speckles develops interactive web mapping and GIS applications, integrates AI into mapping workflows and provides geospatial data engineering services.</p>
+          <div class="actions">
+            <a class="button" href="/services/">Explore geospatial services</a>
+            <a class="button secondary" href="/contact/">Discuss a geospatial project</a>
+          </div>
+        </div>
       </div>
+      <figure class="map" aria-label="Illustrative AI mapping workflow" data-step="3">
+        <div class="terrain" aria-hidden="true">
+          <img class="route" src="/assets/route.webp" width="1800" height="1200" alt="">
+          <span class="city manchester"><b>Manchester</b></span>
+          <span class="city london"><b>London</b></span>
+        </div>
+        <figcaption>
+          <div>
+            <a href="/projects/ai-assisted-mapping/#workflow">AI mapping example</a>
+            <p aria-live="polite" aria-atomic="true">Make the route more prominent and label both cities.</p>
+          </div>
+          <div class="steps" hidden>
+            <button aria-label="Previous mapping instruction">←</button>
+            <button aria-label="Next mapping instruction">→</button>
+          </div>
+        </figcaption>
+        <small><a href="https://www.naturalearthdata.com/">Natural Earth</a> · <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Terrain</a> · <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a></small>
+      </figure>
     </section>
 
     <section class="section tint" id="services" aria-labelledby="services-title">
@@ -45,14 +71,17 @@
         <p class="section-intro">From cleaning and integrating GIS data to developing web maps and connecting mapping platforms with AI.</p>
         <div class="home-capabilities">
           <article>
+            <svg viewBox="0 0 32 32" width="34" height="34" aria-hidden="true"><path d="M13 3Q12 13 3 14Q12 15 13 25Q14 15 23 14Q14 13 13 3ZM25 2V9M21.5 5.5H28.5M24 21V29M20 25H28"/></svg>
             <h3><a href="/services/#geoai">AI &amp; Geospatial Integration</a></h3>
             <p>Natural-language map creation, conversational GIS, geographic data exploration and AI-assisted spatial data workflows.</p>
           </article>
           <article>
+            <svg viewBox="0 0 32 32" width="34" height="34" aria-hidden="true"><path d="M3 8L12 4L21 8L29 4V24L21 28L12 24L3 28ZM12 4V24M21 8V28"/></svg>
             <h3><a href="/services/#mapping">GIS Applications &amp; Mapping Platforms</a></h3>
             <p>Interactive web mapping, web GIS, thematic maps, regional comparisons and integration with existing mapping platforms.</p>
           </article>
           <article>
+            <svg viewBox="0 0 32 32" width="34" height="34" aria-hidden="true"><ellipse cx="16" cy="7" rx="12" ry="4"/><path d="M4 7V25C4 30.5 28 30.5 28 25V7M4 16C4 21.5 28 21.5 28 16"/></svg>
             <h3><a href="/services/#data-engineering">Geospatial Data Engineering</a></h3>
             <p>GIS data cleaning and validation, spatial ETL, OpenStreetMap extraction, automation and spatial databases.</p>
           </article>
@@ -114,7 +143,7 @@
         <div class="prose">
           <p>Tech Speckles is a founder-led software development business based in India, with a professional focus on geospatial engineering.</p>
           <p>Tech Speckles brings together traditional GIS expertise and modern software engineering, connecting geospatial data, mapping technologies and AI with existing software systems.</p>
-          <p>Founded by Gagan Bansal, with over 25 years of experience across geospatial systems and software engineering, from remote sensing and web mapping to platform architecture and AI integration.</p>
+          <p>Founded by Gagan Bansal, with <strong>over 25 years of experience</strong> across geospatial systems and software engineering, from remote sensing and web mapping to platform architecture and AI integration.</p>
           <p><a class="text-link" href="/about/">About Tech Speckles &rarr;</a></p>
         </div>
       </div>

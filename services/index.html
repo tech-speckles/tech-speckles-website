@@ -12,12 +12,14 @@
   <meta property="og:description" content="GIS data processing and geospatial data engineering, web mapping applications, spatial analysis and AI integration.">
   <meta property="og:url" content="https://techspeckles.com/services/">
   <link rel="stylesheet" href="/assets/company.css">
+  <script src="/assets/menu.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header"><div class="container header-inner">
     <a class="wordmark" href="/">Tech Speckles</a>
-    <nav class="site-nav" aria-label="Main navigation">
+    <button class="menu-toggle" aria-expanded="false" aria-controls="navigation" hidden>Menu</button>
+    <nav id="navigation" class="site-nav" aria-label="Main navigation">
       <a href="/services/" aria-current="page">Geospatial Services</a>
       <a href="/projects/">Projects</a>
       <a href="/products/">Products</a>
@@ -28,7 +30,7 @@
   </div></header>
   <main id="main" class="editorial container">
     <article class="editorial-content editorial-detail services-detail">
-      <header class="editorial-header">
+      <header class="editorial-header geographic">
         <h1>Geospatial Services</h1>
         <p class="editorial-intro">Tech Speckles develops interactive web mapping and GIS applications, and integrates AI into mapping platforms.</p>
         <p class="editorial-intro">GIS data processing and geospatial data engineering services focus on preparing, validating and integrating geographic datasets for analysis, mapping and spatial databases.</p>

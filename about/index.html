@@ -12,12 +12,14 @@
   <meta property="og:description" content="Gagan Bansal's professional background in GIS, geospatial engineering, mapping platforms and software architecture.">
   <meta property="og:url" content="https://techspeckles.com/about/">
   <link rel="stylesheet" href="/assets/company.css">
+  <script src="/assets/menu.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header"><div class="container header-inner">
     <a class="wordmark" href="/">Tech Speckles</a>
-    <nav class="site-nav" aria-label="Main navigation">
+    <button class="menu-toggle" aria-expanded="false" aria-controls="navigation" hidden>Menu</button>
+    <nav id="navigation" class="site-nav" aria-label="Main navigation">
       <a href="/services/">Geospatial Services</a>
       <a href="/projects/">Projects</a>
       <a href="/products/">Products</a>
@@ -27,9 +29,129 @@
     </nav>
   </div></header>
   <main id="main" class="editorial container">
-    <article class="editorial-content editorial-detail ">
-      <header class="editorial-header"><h1>About Tech Speckles</h1><p class="editorial-intro">Tech Speckles is a founder-led software development business based in India, specializing professionally in geospatial engineering.</p></header>
-      <div class="editorial-body"><nav class="editorial-jump editorial-rail" aria-label="On this page"><span class="rail-label">On this page</span><a href="#founder">Founder</a><a href="#experience">Professional background</a><a href="#geospatial">Geospatial engineering</a><a href="#software">Software architecture</a><a href="#education">Education</a><a href="#today">Tech Speckles today</a></nav><div class="editorial-sections"><section id="founder"><h2>Gagan Bansal — Founder</h2><p>I'm Gagan Bansal, with over 25 years of experience across geospatial systems and software engineering. My career began in photogrammetry, remote sensing and GIS, then expanded into web mapping platforms, spatial data processing and large-scale software architecture.</p><p>My current professional work brings together geospatial engineering, software architecture and artificial intelligence. Alongside client work, I develop software products and applications through Tech Speckles.</p></section><section id="experience"><h2>Professional background</h2><div class="portfolio-list"><div class="career-entry"><span class="portfolio-label">2008–2026</span><div><h3>Rediff.com</h3><p>Architect working across mapping platforms, geospatial applications and backend infrastructure. The role expanded from mapping systems into broader platform engineering.</p></div></div><div class="career-entry"><span class="portfolio-label">2007–2008</span><div><h3>Reliance BIG Entertainment</h3><p>Worked on BIGMaps, web-based local search and routing, spatial databases and road-network development.</p></div></div><div class="career-entry"><span class="portfolio-label">2001–2007</span><div><h3>National Remote Sensing Centre (NRSC), ISRO</h3><p>Scientist/Engineer working on photogrammetry, remote sensing, municipal GIS, spatial data modelling and mapping workflows.</p></div></div><div class="career-entry"><span class="portfolio-label">2000–2001</span><div><h3>Early career</h3><p>Research and engineering work in watershed analysis, digital mapping and photogrammetry.</p></div></div></div></section><section id="geospatial"><h2>Geospatial engineering and mapping</h2><div class="data-service-list"><div class="data-service-row"><h3>Mapping platform architecture</h3><div><p>Migration from proprietary GIS infrastructure to open-source mapping technologies, including MapServer and PostGIS.</p></div></div><div class="data-service-row"><h3>Data-driven visualization</h3><div><p>Election maps and real-time results, socioeconomic data journalism and interactive geographic visualizations.</p></div></div><div class="data-service-row"><h3>Spatial analysis and GIS</h3><div><p>Municipal spatial data models, watershed analysis, road-network routing and air quality mapping using spatial interpolation.</p></div></div><div class="data-service-row"><h3>Mapping integrations</h3><div><p>Multilingual map rendering, embeddable map widgets, static map APIs and integration with external geospatial services.</p></div></div></div></section><section id="software"><h2>Software architecture and platform engineering</h2><p>The work at Rediff also covered software infrastructure beyond GIS, building experience in the design, integration and operation of complex applications.</p><ul><li>OAuth 2.0 and OpenID Connect identity platforms and secure API access.</li><li>Kafka-based data ingestion and processing pipelines.</li><li>Real-time messaging, notifications and WebSocket-based systems.</li><li>Distributed storage, recovery workflows and systems integration.</li><li>Chatbot platforms and internal workflow automation.</li></ul><p>This experience informs the engineering approach to geospatial projects today. Current client services remain focused on GIS data processing, geospatial data engineering, mapping applications and GeoAI.</p></section><section id="education"><h2>Education</h2><ul><li>M.Tech, Remote Sensing — BIT Mesra.</li><li>B.E., Civil Engineering — GZS College of Engineering and Technology.</li></ul></section><section id="today"><h2>Tech Speckles today</h2><p>Professional services focus on GIS data processing, mapping applications and geospatial AI integration. Product development includes tools for everyday work and applications inspired by curiosity.</p><p><a class="text-link" href="/services/">Geospatial Services &rarr;</a> &middot; <a class="text-link" href="/projects/">Selected projects &rarr;</a></p></section></div></div>
+    <article class="editorial-content editorial-detail">
+      <header class="editorial-header">
+        <h1>About Tech Speckles</h1>
+        <p class="editorial-intro">Tech Speckles is a founder-led software development business based in India, specializing in geospatial engineering.</p>
+      </header>
+      <div class="editorial-body">
+        <nav class="editorial-jump editorial-rail" aria-label="On this page">
+          <span class="rail-label">On this page</span>
+          <a href="#founder">Founder</a>
+          <a href="#experience">Professional background</a>
+          <a href="#geospatial">Geospatial engineering</a>
+          <a href="#software">Software architecture</a>
+          <a href="#education">Education</a>
+          <a href="#today">Tech Speckles today</a>
+        </nav>
+        <div class="editorial-sections">
+          <section id="founder">
+            <h2>Gagan Bansal — Founder</h2>
+            <p>I'm Gagan Bansal, a software architect and engineer with over 25 years of experience in geospatial technology and software development. I started in photogrammetry, remote sensing and GIS, then went on to design and build web mapping platforms, software products and distributed systems.</p>
+            <p>At Tech Speckles, I develop interactive GIS applications, automate spatial data processing and integrate AI into mapping workflows. Alongside client work, I build my own software products and creative applications.</p>
+          </section>
+
+          <section id="experience">
+            <h2>Professional background</h2>
+            <div class="portfolio-list">
+              <div class="career-entry">
+                <span class="portfolio-label">2008–2026</span>
+                <div>
+                  <h3>Rediff.com</h3>
+                  <p>Led the architecture and development of Rediff Maps, including its migration to an open-source mapping platform. Developed interactive election maps with live constituency-level results, data journalism platforms, multilingual mapping systems and real-time air quality visualizations.</p>
+                  <p>Designed and built software products and platform components for authentication, real-time messaging, notifications, mail data processing, document collaboration, chatbot platforms and workflow automation.</p>
+                </div>
+              </div>
+              <div class="career-entry">
+                <span class="portfolio-label">2007–2008</span>
+                <div>
+                  <h3>Reliance BIG Entertainment</h3>
+                  <p>Set up MapServer with spatial database support for BIGMaps, a local search and routing platform. Contributed to road-network development and shortest-path routing.</p>
+                </div>
+              </div>
+              <div class="career-entry">
+                <span class="portfolio-label">2001–2007</span>
+                <div>
+                  <h3>National Remote Sensing Centre (NRSC), ISRO</h3>
+                  <p>Worked across aerial photogrammetry, satellite image processing, GPS surveys, thematic mapping, 3D city modelling, GIS application development and capacity building.</p>
+                  <p>Led all technical aspects of a national large-scale mapping project using high-resolution satellite imagery, including development of mapping standards. Also led municipal GIS projects for Bengaluru and Rajkot.</p>
+                </div>
+              </div>
+              <div class="career-entry">
+                <span class="portfolio-label">2000–2001</span>
+                <div>
+                  <h3>Kampsax India Pvt Ltd (now COWI India)</h3>
+                  <p>Worked on mapping and photogrammetry projects for Kampsax Denmark covering areas in Denmark, Ireland and Germany. The work included digital mapping from aerial orthophotos, aerotriangulation, DTM generation, vector mapping and 3D land-use mapping. Developed custom MapBasic tools for map production.</p>
+                </div>
+              </div>
+              <div class="career-entry">
+                <span class="portfolio-label">2000</span>
+                <div>
+                  <h3>Indian Agricultural Research Institute (IARI), New Delhi</h3>
+                  <p>Contributed to a decision-support system for watershed delineation and prioritization by modifying and running GIS scripts with different rainfall and soil permeability inputs.</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section id="geospatial">
+            <h2>Geospatial engineering and mapping</h2>
+            <div class="data-service-list">
+              <div class="data-service-row">
+                <h3>Mapping platforms</h3>
+                <p>Migrated Rediff Maps from ArcGIS to MapServer, PostGIS and TileCache.</p>
+              </div>
+              <div class="data-service-row">
+                <h3>Election maps and data journalism</h3>
+                <p>Built live constituency maps for election results and tools for editors to publish map-based stories from socioeconomic data.</p>
+              </div>
+              <div class="data-service-row">
+                <h3>Air quality mapping</h3>
+                <p>Used kriging to estimate air quality between monitoring stations and display the results on real-time maps.</p>
+              </div>
+              <div class="data-service-row">
+                <h3>Map rendering and APIs</h3>
+                <p>Developed Hindi and Gujarati map tiles, embeddable widgets and static map APIs. Integrated Rediff Maps with ISRO’s Bhuvan platform.</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="software">
+            <h2>Software architecture and platform engineering</h2>
+            <div class="data-service-list">
+              <div class="data-service-row">
+                <h3>Identity and access</h3>
+                <p>Designed and implemented Rediff’s OAuth 2.0 and OpenID Connect server for sign-in, token management and API access.</p>
+              </div>
+              <div class="data-service-row">
+                <h3>Mail infrastructure</h3>
+                <p>Designed Kafka pipelines to process mail metadata and track conversations. Built disaster recovery workflows for distributed mail storage.</p>
+              </div>
+              <div class="data-service-row">
+                <h3>Real-time messaging</h3>
+                <p>Built real-time messaging and mobile notification services using WebSockets and RabbitMQ.</p>
+              </div>
+              <div class="data-service-row">
+                <h3>Collaboration and automation</h3>
+                <p>Integrated Collabora Online for document editing and developed a chatbot platform for sales and support teams.</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="education">
+            <h2>Education</h2>
+            <ul>
+              <li>M.Tech, Remote Sensing — BIT Mesra.</li>
+              <li>B.E., Civil Engineering — GZS College of Engineering and Technology.</li>
+            </ul>
+          </section>
+
+          <section id="today">
+            <h2>Tech Speckles today</h2>
+            <p><a class="text-link" href="/services/">Geospatial Services &rarr;</a> &middot; <a class="text-link" href="/projects/">Selected projects &rarr;</a> &middot; <a class="text-link" href="/products/">Software products &rarr;</a></p>
+          </section>
+        </div>
+      </div>
     </article>
   </main>
   <footer class="site-footer"><div class="container footer-inner">

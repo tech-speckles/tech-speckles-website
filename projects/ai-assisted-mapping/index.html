@@ -12,12 +12,14 @@
   <meta property="og:description" content="Development of an AI-assisted mapping system that creates and edits maps through natural language, combining geographic data, location resolution and map visualization.">
   <meta property="og:url" content="https://techspeckles.com/projects/ai-assisted-mapping/">
   <link rel="stylesheet" href="/assets/company.css">
+  <script src="/assets/menu.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header"><div class="container header-inner">
     <a class="wordmark" href="/">Tech Speckles</a>
-    <nav class="site-nav" aria-label="Main navigation">
+    <button class="menu-toggle" aria-expanded="false" aria-controls="navigation" hidden>Menu</button>
+    <nav id="navigation" class="site-nav" aria-label="Main navigation">
       <a href="/services/">Geospatial Services</a>
       <a href="/projects/" aria-current="location">Projects</a>
       <a href="/products/">Products</a>
@@ -28,11 +30,21 @@
   </div></header>
   <main id="main" class="editorial container">
     <article class="editorial-content editorial-detail">
-      <header class="editorial-header">
+      <header class="editorial-header project-header">
         <p class="editorial-back"><a href="/projects/">&larr; Projects</a></p>
         <h1>AI-assisted Map Creation &amp; Editing</h1>
         <div class="evidence-meta case-meta"><span>Professional work</span><span class="evidence-status">Ongoing client project</span></div>
         <p class="editorial-intro">Development of a conversational mapping service that turns natural-language requests into geographic features and map edits. The work connects AI, geographic data services and an existing professional mapping platform.</p>
+        <figure class="project-map">
+          <div class="map-art">
+            <div class="terrain" role="img" aria-label="Example route from Manchester to London">
+              <img class="route" src="/assets/route.webp" width="1800" height="1200" alt="">
+              <span class="city manchester"><b>Manchester</b></span>
+              <span class="city london"><b>London</b></span>
+            </div>
+          </div>
+          <figcaption>Illustrative route · <a href="https://www.naturalearthdata.com/">Natural Earth</a> · <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Terrain</a> · <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a></figcaption>
+        </figure>
       </header>
 
       <div class="editorial-body">
@@ -77,7 +89,6 @@
       <section id="outputs">
         <h2>Map outputs and current status</h2>
         <p>The integration supports interactive map outputs as well as rendered maps and animations where supported by the mapping platform. This is ongoing client work, covering the development of the conversational service and its integration with existing geographic and mapping services.</p>
-        <p class="editorial-note">Client identity, proprietary data and implementation details are not disclosed.</p>
         <p><a href="/services/#geoai">Explore geospatial AI services</a> &middot; <a href="/contact/">Discuss a related project</a></p>
       </section>
         </div>
